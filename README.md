@@ -53,5 +53,9 @@ for pt in traverse:
 ## Repository
 
 ```
-No1MLEngineer/haql-pipesim (private)
+haql-lab/haql-pipesim
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
